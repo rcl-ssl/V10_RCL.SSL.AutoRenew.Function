@@ -90,7 +90,7 @@
             },
             {
               "name": "RCLSSLAPI:ApiBaseUrl",
-              "value": "https://rclapi.azure-api.net/prod/v3"
+              "value": "https://rclapi.azure-api.net/prod/v4"
             },
             {
               "name": "RCLSSLAPI:ApiKey",
