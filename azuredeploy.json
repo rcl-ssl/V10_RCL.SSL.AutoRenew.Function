@@ -16,16 +16,16 @@
     "storageAccountType": "Standard_LRS"
   },
   "resources": [
-    {
-      "type": "Microsoft.Storage/storageAccounts",
-      "apiVersion": "2021-02-01",
-      "name": "[variables('storageAccountName')]",
-      "location": "[variables('location')]",
-      "kind": "Storage",
-      "sku": {
-        "name": "[variables('storageAccountType')]"
-      }
-    },
+   {
+  "type": "Microsoft.Storage/storageAccounts",
+  "apiVersion": "2021-02-01",
+  "name": "[variables('storageAccountName')]",
+  "location": "[variables('location')]",
+  "kind": "StorageV2",
+  "sku": {
+    "name": "[variables('storageAccountType')]"
+  }
+},
     {
       "type": "Microsoft.Web/serverfarms",
       "apiVersion": "2021-02-01",
